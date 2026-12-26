@@ -1,6 +1,6 @@
 [package]
 name = "irodori-extension-motherduck"
-version = "0.1.7"
+version = "0.1.8-alpha.1"
 edition = "2021"
 license = "0BSD"
 description = "Native Irodori Table connector extension for MotherDuck."
@@ -27,7 +27,7 @@ default = []
 bundled-duckdb = ["duckdb/bundled"]
 
 [dependencies]
-irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.6" }
+irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.7-alpha.1" }
 duckdb = { version = "1", default-features = false, features = ["download-lib"] }
 serde_json = "1"
 
